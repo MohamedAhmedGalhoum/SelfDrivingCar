@@ -1,0 +1,11 @@
+body {
+    margin: 0;
+    background: darkgray;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+}
+
+#myCanvas {
+    background: lightgray;
+}
